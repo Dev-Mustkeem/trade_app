@@ -14,7 +14,9 @@ void main() {
   testWidgets('application starts with the canonical light theme', (
     tester,
   ) async {
-    await tester.pumpWidget(const TradeApplication());
+    await tester.pumpWidget(
+      const TradeApplication(home: Scaffold(body: SizedBox.shrink())),
+    );
 
     final BuildContext context = tester.element(find.byType(Scaffold));
     final ThemeData theme = Theme.of(context);

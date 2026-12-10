@@ -30,6 +30,12 @@ abstract final class AppFormatters {
     return '$sign${currencyFromPaise(paise)}';
   }
 
+  /// Formats [paise] as a signed decimal change without a currency symbol.
+  static String signedDecimalFromPaise(int paise) {
+    final String sign = paise >= 0 ? '+' : '';
+    return '$sign${(paise / 100).toStringAsFixed(2)}';
+  }
+
   /// Formats [value] for order confirmation details.
   static String orderDateTime(DateTime value) {
     return _orderDateTime.format(value.toLocal());
