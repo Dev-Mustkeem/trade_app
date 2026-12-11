@@ -46,6 +46,16 @@ class TradingService extends GetxService {
     _ledger.value = _repository.read();
   }
 
+  /// Restores the deterministic opening wallet and portfolio snapshot.
+  ///
+  /// The replacement is persisted before it is published so observers never
+  /// see a reset that failed to reach local storage.
+  Future<void> resetWallet() async {
+    final TradingLedger opening = SeedTradingLedger.create();
+    await _repository.save(opening);
+    _ledger.value = opening;
+  }
+
   /// Returns currently held shares for [symbol].
   int quantityHeld(String symbol) => ledger.holdingFor(symbol)?.quantity ?? 0;
 

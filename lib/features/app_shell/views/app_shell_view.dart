@@ -35,7 +35,7 @@ class AppShellView extends GetView<AppShellController> {
         subtitle: 'NSE Market Feed',
         balancePaise: balancePaise,
         selectedIndex: selectedIndex,
-        onControlsPressed: selectedIndex == 0 ? controller.openControls : null,
+        onControlsPressed: controller.openControls,
         controlsTooltip: selectedIndex == 0
             ? 'Manage Watchlists'
             : 'Feed & Controls',

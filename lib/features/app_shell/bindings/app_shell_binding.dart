@@ -1,6 +1,8 @@
 import 'package:get/get.dart';
 import 'package:trade_app/core/widgets/trade_bottom_navigation.dart';
 import 'package:trade_app/features/app_shell/controllers/app_shell_controller.dart';
+import 'package:trade_app/features/app_shell/controllers/feed_controls_controller.dart';
+import 'package:trade_app/features/app_shell/views/feed_controls_view.dart';
 import 'package:trade_app/features/market/controllers/market_controller.dart';
 import 'package:trade_app/features/market/services/market_data_service.dart';
 import 'package:trade_app/features/trading/controllers/holdings_controller.dart';
@@ -29,14 +31,16 @@ class AppShellBinding extends Bindings {
   void dependencies() {
     Get.lazyPut<AppShellController>(
       () => AppShellController(() {
-        Get.to<void>(
-          () => const ManageWatchlistsView(),
-          binding: BindingsBuilder(() {
-            Get.lazyPut<ManageWatchlistsController>(
-              () => ManageWatchlistsController(Get.find<WatchlistController>()),
-            );
-          }),
-        );
+        final AppShellController shell = Get.find<AppShellController>();
+        if (shell.selectedIndex == PrimaryDestination.watchlist.index) {
+          Get.to<void>(() => const ManageWatchlistsView(), binding: BindingsBuilder(() {
+            Get.lazyPut<ManageWatchlistsController>(() => ManageWatchlistsController(Get.find<WatchlistController>()));
+          }));
+        } else {
+          Get.to<void>(() => const FeedControlsView(), binding: BindingsBuilder(() {
+            Get.lazyPut<FeedControlsController>(() => FeedControlsController(Get.find<MarketDataService>(), Get.find<TradingService>()));
+          }));
+        }
       }),
       fenix: true,
     );
