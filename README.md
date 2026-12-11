@@ -53,67 +53,22 @@ the primary application shell.
 
 ## Screenshots
 
-Add the corresponding images to `docs/screenshots/` using the filenames below.
+The gallery is arranged in three columns for quick visual review.
 
-### Watchlist
-
-The primary watchlist shows saved stocks, live prices, price movement, and
-quick access to trading.
-
-![Watchlist](docs/screenshots/watchlist.png)
-
-### Live Market Prices
-
-The market screen presents the full supported stock universe with live price
-updates and configurable feed speed.
-
-![Live Market Prices](docs/screenshots/market.png)
-
-### Buy & Sell Order Ticket
-
-The order ticket supports stock selection, buy/sell actions, quantity entry,
-validation, and live order estimates.
-
-![Buy and Sell Order Ticket](docs/screenshots/order-ticket.png)
-
-### Holdings & Portfolio
-
-The portfolio screen summarizes current value, invested value, returns, and
-live holding positions.
-
-![Holdings and Portfolio](docs/screenshots/holdings.png)
-
-### Manage Watchlists
-
-Manage Watchlists supports creating, renaming, deleting, and switching between
-personal watchlists.
-
-![Manage Watchlists](docs/screenshots/manage-watchlists.png)
-
-### Add Stocks
-
-The Add Stocks screen provides searchable stock selection with duplicate
-prevention and per-watchlist counts.
-
-![Add Stocks](docs/screenshots/add-stocks.png)
-
-### Order Confirmation
-
-The confirmation screen presents immutable execution details, updated wallet
-balance, and next-step navigation.
-
-![Order Confirmation](docs/screenshots/order-confirmation.png)
-
-### Feed & Controls
-
-Feed & Controls configures update intervals, price flashes, navigation, local
-persistence status, and wallet reset.
-
-![Feed and Controls](docs/screenshots/feed-controls.png)
-
-### Order History
-
-Order History lists executed trades with side filters, prices, quantities, and
-order totals.
-
-![Order History](docs/screenshots/order-history.png)
+<table>
+<tr>
+<td width="33%" valign="top"><strong>Watchlist</strong><br><br><img src="docs/screenshots/watchlist.png" alt="Watchlist" width="280"><br><br>Saved stocks with live prices, movement, and quick access to trading.</td>
+<td width="33%" valign="top"><strong>Live Market Prices</strong><br><br><img src="docs/screenshots/market.png" alt="Live Market Prices" width="280"><br><br>Full market overview with continuously updating prices and feed controls.</td>
+<td width="33%" valign="top"><strong>Buy &amp; Sell Order Ticket</strong><br><br><img src="docs/screenshots/order-ticket.png" alt="Buy and Sell Order Ticket" width="280"><br><br>Stock selection, side, quantity, validation, and live order estimates.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><strong>Holdings &amp; Portfolio</strong><br><br><img src="docs/screenshots/holdings.png" alt="Holdings and Portfolio" width="280"><br><br>Current value, invested value, returns, and live holding positions.</td>
+<td width="33%" valign="top"><strong>Manage Watchlists</strong><br><br><img src="docs/screenshots/manage-watchlists.png" alt="Manage Watchlists" width="280"><br><br>Create, rename, delete, and switch between personal watchlists.</td>
+<td width="33%" valign="top"><strong>Add Stocks</strong><br><br><img src="docs/screenshots/add-stocks.png" alt="Add Stocks" width="280"><br><br>Searchable stock picker with duplicate prevention and watchlist counts.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><strong>Order Confirmation</strong><br><br><img src="docs/screenshots/order-confirmation.png" alt="Order Confirmation" width="280"><br><br>Immutable execution details, updated wallet balance, and next actions.</td>
+<td width="33%" valign="top"><strong>Feed &amp; Controls</strong><br><br><img src="docs/screenshots/feed-controls.png" alt="Feed and Controls" width="280"><br><br>Feed speed, price flashes, navigation, persistence status, and wallet reset.</td>
+<td width="33%" valign="top"><strong>Order History</strong><br><br><img src="docs/screenshots/order-history.png" alt="Order History" width="280"><br><br>Executed trades with side filters, prices, quantities, and totals.</td>
+</tr>
+</table>
