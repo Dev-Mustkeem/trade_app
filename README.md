@@ -53,10 +53,8 @@ the primary application shell.
 
 ## Screenshots
 
-The gallery is arranged in three columns for quick visual review.
-
 <table>
-<tr>
+<tr>W
 <td width="33%" valign="top"><strong>Watchlist</strong><br><br><img src="docs/screenshots/watchlist.png" alt="Watchlist" width="280"><br><br>Saved stocks with live prices, movement, and quick access to trading.</td>
 <td width="33%" valign="top"><strong>Live Market Prices</strong><br><br><img src="docs/screenshots/market.png" alt="Live Market Prices" width="280"><br><br>Full market overview with continuously updating prices and feed controls.</td>
 <td width="33%" valign="top"><strong>Buy &amp; Sell Order Ticket</strong><br><br><img src="docs/screenshots/order-ticket.png" alt="Buy and Sell Order Ticket" width="280"><br><br>Stock selection, side, quantity, validation, and live order estimates.</td>
